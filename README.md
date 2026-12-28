@@ -28,6 +28,10 @@ companion to the AWS `ai-platform-proof` project. It is a reference implementati
    └────────────────────────────────────────────────────────────┘
 ```
 
+## Security
+
+See [SECURITY.md](SECURITY.md) for the OWASP LLM Top 10 (2025) mapping, secure-by-design controls and residual gaps.
+
 ## Capabilities demonstrated
 
 | Requirement | Where |
